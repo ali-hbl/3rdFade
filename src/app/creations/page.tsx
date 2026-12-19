@@ -84,6 +84,39 @@ export default function Creations() {
       description:
         "A cinematic commercial of a new speaker to explore sound and music with a new dimension.",
     },
+    {
+      id: 7,
+      title: "With her",
+      category: "films",
+      duration: "2:33",
+      date: "2026",
+      thumbnail: "/thumbnails/With_her.png",
+      url: "https://www.youtube.com/watch?v=EOof9IKZMVk",
+      description:
+        "On a rainy Halloween night, a mother and her young daughter are getting ready to go out for dinner. But when the little girl returns to her bedroom to retrieve her favorite stuffed toy, an ordinary evening takes a terrifying turn.",
+    },
+    {
+      id: 8,
+      title: "Under the surface",
+      category: "films",
+      duration: "10:32",
+      date: "2026",
+      thumbnail: "/thumbnails/Under_the_surface.jpg",
+      url: "https://www.youtube.com/watch?v=gIlXlCKt8Ro",
+      description:
+        "When Mike becomes increasingly distant and withdrawn, his partner struggles to understand what is happening to the man she loves. As silence and misunderstandings threaten their relationship, she searches for answers, unaware of what lies beneath the surface.",
+    },
+    {
+      id: 9,
+      title: "An ordinary day",
+      category: "films",
+      duration: "21:52",
+      date: "2026",
+      thumbnail: "/thumbnails/An_ordinary_day.png",
+      url: "https://www.youtube.com/watch?v=cVwjNLFqB3w",
+      description:
+        "In a futuristic society where human emotions are regulated by mandatory implants, a man decides to break free from a system known as the Protocol. Hunted by the authorities, he embarks on a personal journey to rediscover his emotions and what it truly means to be human.",
+    },
   ];
 
   const filteredProjects = projects.filter((project) => {

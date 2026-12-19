@@ -7,11 +7,11 @@ import Link from "next/link";
 
 const featuredWorks = [
   {
-    title: "Goldorak",
+    title: "An ordinary day",
     subtitle:
-      "A cinematic tribute reimagining the iconic Goldorak universe through a modern visual approach. The project reached over 500K views, combining nostalgia, storytelling and cinematic imagery.",
-    thumbnail: "/thumbnails/GOLDORAK.png",
-    url: "https://www.youtube.com/watch?v=52SvGtmte3Q",
+      "In a futuristic society where human emotions are regulated by mandatory implants, a man decides to break free from a system known as the Protocol. Hunted by the authorities, he embarks on a personal journey to rediscover his emotions and what it truly means to be human.",
+    thumbnail: "/thumbnails/An_ordinary_day.png",
+    url: "https://www.youtube.com/watch?v=cVwjNLFqB3w",
   },
   {
     title: "Who's Lying?",
@@ -21,11 +21,11 @@ const featuredWorks = [
     url: "https://www.youtube.com/watch?v=xs76OuD5ZNU",
   },
   {
-    title: "Lonely Time",
+    title: "Goldorak",
     subtitle:
-      "A music video exploring the loneliness hidden behind our hyperconnected lives. Surrounded by screens and social networks, we have never been more connected - yet we can still feel deeply alone.",
-    thumbnail: "/thumbnails/LONELY_TIMES.png",
-    url: "https://www.youtube.com/watch?v=JNwDhtfoo78",
+      "A cinematic tribute reimagining the iconic Goldorak universe through a modern visual approach. The project reached over 500K views, combining nostalgia, storytelling and cinematic imagery.",
+    thumbnail: "/thumbnails/GOLDORAK.png",
+    url: "https://www.youtube.com/watch?v=52SvGtmte3Q",
   },
 ];
 
